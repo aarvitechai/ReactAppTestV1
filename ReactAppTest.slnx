@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="reactapptest.client/reactapptest.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="ReactAppTest.Server/ReactAppTest.Server.csproj" />
+</Solution>
